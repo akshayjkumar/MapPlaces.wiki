@@ -7,10 +7,13 @@ This project also includes unit tests using Robolectric, Mockito and PowerMock.
 
 
 ## App Screenshots
-![Main Map screen](https://github.com/akshayjkumar/MapPlaces/blob/develop/screenshots/Ss2_Map.png?raw=true) _ _ ![Search for places](https://github.com/akshayjkumar/MapPlaces/blob/develop/screenshots/Ss3_Search.png?raw=true)
+![Main Map screen](https://github.com/akshayjkumar/MapPlaces/blob/develop/screenshots/Ss2_Map.png?raw=true)
 
+![Search for places](https://github.com/akshayjkumar/MapPlaces/blob/develop/screenshots/Ss3_Search.png?raw=true)
 
-![Search quick peek](https://github.com/akshayjkumar/MapPlaces/blob/develop/screenshots/Ss4_Quick_Details.png?raw=true) _ _ ![More details page](https://github.com/akshayjkumar/MapPlaces/blob/develop/screenshots/Ss5_More_Details.png?raw=true)
+![Search quick peek](https://github.com/akshayjkumar/MapPlaces/blob/develop/screenshots/Ss4_Quick_Details.png?raw=true)
+
+![More details page](https://github.com/akshayjkumar/MapPlaces/blob/develop/screenshots/Ss5_More_Details.png?raw=true)
 
 
 ## Project Configuration Details
