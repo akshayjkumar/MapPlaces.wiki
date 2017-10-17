@@ -1,6 +1,8 @@
 
 # Around Me
 
+![App icon](https://github.com/akshayjkumar/MapPlaces/blob/master/screenshots/ic_launcher.png?raw=true)
+
 This is a simple map application that lets user search for locations or places around them. Data for location and places are fetched from Google Maps & Places APIs using Retrofit networking library for Android. Model View Presenter (MVP)  pattern is implemented in this project, using Dagger for dependency injection and Reactive extensions for asynchronous and event-based design. MVP makes view independent of the underlying data itself, making it decoupled from interfaces and data access mechanisms. This improves code Extensibility, Maintainability and Testability due to well separated layers. Realm is implemented for data persistence. Storing data is not in-scope of implemented functionalities, but will become handy for future enhancements. Data access through DAO provides functionality to fetch from both Retrofit and Realm. 
 
 This project also includes unit tests using Robolectric, Mockito and PowerMock.
