@@ -32,3 +32,22 @@ Android Studio - 2.3
 7. Picasso - Image library
 8. Google Play Services - Map & Location
 9. Mockito, Power Mock & Robolectric - Android Unit Testing
+
+## Unit Testing
+
+MVP pattern helps to abstract many dependencies out thereby making production code highly testable.
+Unit tests are implemented using Robolectric, Mockito and PowerMocks. Unit tests for Realm is not part of this
+project as data persistence is not required. However, Data access objects provides mechanism for Realm too ;). 
+
+### Unit test cases implemented covers 
+1. Models
+2. Data Sources
+3. Presenters and View interactions
+
+## Troubles running Robolectric Unit tests?
+It is not unusual that Robolectric tests fails due to configuration issues. Most common issues are related to accessing AndroidManifest.xml file and other project resources. Ensure that $MODULE_DIR$ is set in the test configuration.
+
+
+
+
+
